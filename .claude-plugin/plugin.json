@@ -1,0 +1,25 @@
+{
+  "name": "excellent-memory",
+  "version": "1.0.0",
+  "description": "Give Claude Code the memory of every past agent session on your computer: past decisions, why something changed, what failed before and where work left off, with a citation for every match.",
+  "author": {
+    "name": "Excellent Software",
+    "url": "https://www.excellent.so"
+  },
+  "homepage": "https://www.excellent.so/memory",
+  "repository": "https://github.com/excellent-so/claude-memory-plugin",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "agent-memory",
+    "context",
+    "sessions",
+    "history",
+    "team"
+  ],
+  "privacyPolicyUrl": "https://www.excellent.so/privacy",
+  "displayName": "Excellent Memory",
+  "documentationUrl": "https://www.excellent.so/docs/recall",
+  "supportUrl": "https://www.excellent.so/docs/recall",
+  "termsOfServiceUrl": "https://www.excellent.so/terms"
+}

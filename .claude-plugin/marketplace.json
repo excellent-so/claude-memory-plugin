@@ -1,0 +1,15 @@
+{
+  "name": "excellent-memory",
+  "description": "Excellent Memory for Claude Code.",
+  "owner": {
+    "name": "Excellent Software",
+    "url": "https://www.excellent.so"
+  },
+  "plugins": [
+    {
+      "name": "excellent-memory",
+      "source": "./",
+      "description": "Give Claude Code the memory of every past agent session on your computer, with a citation for every match."
+    }
+  ]
+}
